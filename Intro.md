@@ -13,3 +13,9 @@ There are two ways to handle more requests by scaling up or scaling out.
 
 Scaling Out means adding more machines. This requires a Load Balancer to share the requests and the servers have to be stateless so any server can answer anyone. 
 Easiest way out is scaling up or vertical scaling. 
+
+Scale Up: Bigger Machine
+Scale Out: More Machines
+Load Balancer: Shares the requests, it also sends a tiny request with health check
+Sessions: A note in one server's memory
+Stateless Servers: Sessions in a shared store
